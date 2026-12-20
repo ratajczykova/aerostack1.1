@@ -1,0 +1,11 @@
+quantity,value
+Model envelope X x Y x Z (mm),6197 x 23975 x 150
+Nodes,8787
+CTETRA elements,4220
+Structural mass (kg),60418
+Total applied load (N),484353
+Max displacement (mm),0.554
+"Max von Mises, corner nodes (MPa)",2.12
+"Max von Mises, element centroids (MPa)",1.45
+Allowable stress (MPa),220.8
+Margin of Safety,103.2
