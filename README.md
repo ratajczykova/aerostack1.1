@@ -3,12 +3,6 @@
 **Cargo deck design and structural analysis in Siemens Simcenter 3D**
 Team DLInfinity · SIDC 2026 (Siemens) · Round 2
 
-![Simcenter 3D](https://img.shields.io/badge/Simcenter%203D-2506-0e3d7e)
-![Solver](https://img.shields.io/badge/Nastran-SOL%20101%20linear%20statics-1b64be)
-![Python](https://img.shields.io/badge/Python-pyNastran-338ced)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
-![Award](https://img.shields.io/badge/SIDC%202026-Top%2010%20%C2%B7%20Highly%20Recommended-f5a623)
-
 ![Deck displacement under the full cargo load](displacement_top_view.png)
 
 ## Overview
@@ -26,7 +20,7 @@ analysis in Simcenter 3D under a uniform cargo load of 3.26 kPa (about 330 kg pe
 
 ## Highlights
 
-- 🏆 **Top 10 team at SIDC 2026** and awarded a **Highly Recommended** certificate
+- **Top 10 team at SIDC 2026** and awarded a **Highly Recommended** certificate
 - **0.55 mm** maximum deflection of the deck under 484 kN of distributed cargo load
 - **2.1 MPa** peak von Mises stress, far below the 220.8 MPa allowable for Al 6061-T6 with a 1.25 safety factor
 - Solver converged in 314 iterations to 1e-8
